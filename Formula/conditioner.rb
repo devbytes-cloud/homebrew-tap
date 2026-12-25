@@ -5,21 +5,21 @@
 class Conditioner < Formula
   desc "Conditioner plugin allows you to add, update, or remove conditions on Kubernetes nodes"
   homepage "https://github.com/devbytes-cloud/conditioner"
-  version "1.6.6"
+  version "1.7.0"
   license "Apache-2.0 license"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_x86_64.tar.gz"
-      sha256 "0dd45b6b134c8a67ff401f6ca2de4caf73a32d87d4e0693feb2d91afcc790de8"
+      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_x86_64.tar.gz"
+      sha256 "af4c1dd5fa76efb6eb2e7dbe4ecdb7f9615e2520eea5234d4dcb8b68ea85e45f"
 
       define_method(:install) do
         bin.install "kubectl-conditioner" => "conditioner"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_arm64.tar.gz"
-      sha256 "87c82c3433fffc48d3dc33cd2583abc6d97b84540e25815d85ab16d90f07c73d"
+      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_arm64.tar.gz"
+      sha256 "12c14751b9e3d47f7b6165c2d39afa7f783a5a9bad8ac108a7b2d8ababa871d2"
 
       define_method(:install) do
         bin.install "kubectl-conditioner" => "conditioner"
@@ -29,22 +29,22 @@ class Conditioner < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_x86_64.tar.gz"
-      sha256 "29306fce69197597f3042760bba16c0df461494b12e5b93f44c00e2c5af70521"
+      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_x86_64.tar.gz"
+      sha256 "3b89d479619dfcc92d7e3d501d2fe35f0ed60db5cccaa9b473dc7471a551461b"
       define_method(:install) do
         bin.install "kubectl-conditioner" => "conditioner"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_armv6.tar.gz"
-      sha256 "8aaec35124ca2221704faa094ed41de7f99093961b9d8607b059ebb5458ed3a3"
+      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_armv6.tar.gz"
+      sha256 "301797a0ed436284b2459d04164b2ba7ca6bd53dea620cf907523d013d8fcfee"
       define_method(:install) do
         bin.install "kubectl-conditioner" => "conditioner"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_arm64.tar.gz"
-      sha256 "75553ba167d54c94c1c30540bbf314e419e7e2138bd3fe6adbc85b7dc7f10060"
+      url "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_arm64.tar.gz"
+      sha256 "3c07d46c4f19dba78430689459bfeeec33b28de1d9ac91765c7e48e650e1ca4a"
       define_method(:install) do
         bin.install "kubectl-conditioner" => "conditioner"
       end
